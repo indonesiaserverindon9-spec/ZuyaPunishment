@@ -183,23 +183,25 @@ public final class ZuyaPunishment extends JavaPlugin implements Listener {
             button("<green>Unban / Unmute", "Cabut hukuman", (v, a) -> {
                 data.unban(target.getUniqueId(), staff.getName());
                 data.unmute(target.getUniqueId(), staff.getName());
-                msg(staff, "<green>Hukuman dicabut untuk <white>" + target.getName());
+                msg(staff, "<hijau>Hukuman dicabut untuk <white>" + target.getName());
             })
         );
 
         DialogBase base = DialogBase.builder(mm("<dark_red>Punish: <white>" + target.getName()))
             .body(List.of(
                 DialogBody.plainMessage(mm(info)),
-                DialogBody.item(new ItemStack(Material.IRON_SWORD),
-                    mm("<red>Pilih aksi"),
-                    mm("<gray>Klik tombol di bawah untuk menjalankan hukuman."),
-                    false, false, 16, 16)
+                DialogBody.item(
+                    new ItemStack(Material.IRON_SWORD),
+                    DialogBody.plainMessage(mm("<gray>Klik tombol di bawah untuk menjalankan hukuman.")),
+                    false, false, 16, 16
+                )
             ))
             .canCloseWithEscape(true)
             .pause(false)
             .build();
 
-        DialogType type = DialogType.multiAction(buttons, 2)
+        DialogType type = DialogType.multiAction(buttons)
+            .columns(2)
             .exitAction(ActionButton.builder(mm("<red>Tutup")).build())
             .build();
 
