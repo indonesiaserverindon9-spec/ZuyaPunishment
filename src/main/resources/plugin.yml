@@ -1,0 +1,30 @@
+name: ZuyaPunishment
+version: 1.0.0
+main: id.zuya.punishment.ZuyaPunishment
+api-version: '1.21.11'
+author: falz
+description: Punishment suite for Paper 1.21.11
+
+commands:
+  ban: {description: Ban permanen, usage: /ban <pemain> [alasan], permission: zuya.punish.ban}
+  tempban: {description: Ban sementara, usage: /tempban <pemain> <durasi> [alasan], permission: zuya.punish.tempban}
+  unban: {description: Unban, usage: /unban <pemain>, permission: zuya.punish.unban}
+  kick: {description: Kick, usage: /kick <pemain> [alasan], permission: zuya.punish.kick}
+  mute: {description: Mute permanen, usage: /mute <pemain> [alasan], permission: zuya.punish.mute}
+  tempmute: {description: Mute sementara, usage: /tempmute <pemain> <durasi> [alasan], permission: zuya.punish.tempmute}
+  unmute: {description: Unmute, usage: /unmute <pemain>, permission: zuya.punish.unmute}
+  warn: {description: Peringatan, usage: /warn <pemain> <alasan>, permission: zuya.punish.warn}
+  history: {description: Riwayat punishment, usage: /history <pemain>, permission: zuya.punish.history}
+  punish: {description: Menu punishment, usage: /punish <pemain>, permission: zuya.punish.menu}
+
+permissions:
+  zuya.punish.ban: {default: op}
+  zuya.punish.tempban: {default: op}
+  zuya.punish.unban: {default: op}
+  zuya.punish.kick: {default: op}
+  zuya.punish.mute: {default: op}
+  zuya.punish.tempmute: {default: op}
+  zuya.punish.unmute: {default: op}
+  zuya.punish.warn: {default: op}
+  zuya.punish.history: {default: op}
+  zuya.punish.menu: {default: op}
